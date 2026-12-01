@@ -10,11 +10,11 @@
   };
 
   setUpListener = function($div, callback) {
-    $div.bind("dragover", function(evt) {
+    $div.on("dragover", function(evt) {
       evt.stopPropagation();
       return evt.preventDefault();
     });
-    return $div.bind("drop", function(evt) {
+    return $div.on("drop", function(evt) {
       var file, files, reader, _i, _len, _results;
       evt.stopPropagation();
       evt.preventDefault();
